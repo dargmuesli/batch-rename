@@ -1,5 +1,5 @@
 {
   "extends": [
-    "github>dargmuesli/renovate-config"
+    "github>dargmuesli/renovate-config#1.6.3"
   ]
 }
